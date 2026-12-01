@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Natural language compiler with a persistent semantic graph",
   "homepage": "https://jazyk.org",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/JazykOrg/Jazyk/releases/download/v0.2.2/jazyk-x86_64-pc-windows-msvc.zip",
-      "hash": "ea0cb652a7aa7fd6a45385cbe6979aac238ed030db5ed8c0f652348d562896df"
+      "url": "https://github.com/JazykOrg/Jazyk/releases/download/v0.2.3/jazyk-x86_64-pc-windows-msvc.zip",
+      "hash": "a56ab01d80bffe79d82bff8884cde3adc3d409170d3de8efc9ce35aadfc9b83c"
     }
   },
   "bin": "jazyk.exe",
