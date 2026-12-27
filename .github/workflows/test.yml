@@ -24,6 +24,10 @@ jobs:
         run: |
           scoop bucket add jazyk https://github.com/JazykOrg/scoop-bucket
           if ($LASTEXITCODE -ne 0) { throw 'Bucket registration failed' }
+          # An outdated Scoop updates itself and pulls its buckets before an install.
+          # A pull fails on the revision selected below, so update first.
+          scoop update
+          if ($LASTEXITCODE -ne 0) { throw 'Scoop update failed' }
           $bucket = "$env:USERPROFILE/scoop/buckets/jazyk"
           git -C $bucket fetch --depth=1 origin $env:GITHUB_SHA
           if ($LASTEXITCODE -ne 0) { throw 'Cannot fetch the reviewed bucket revision' }
